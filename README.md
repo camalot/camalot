@@ -1,18 +1,24 @@
 ![Metrics](/github-metrics.svg)
 <!-- https://github.com/lowlighter/metrics/blob/master/.github/readme/partials/documentation/setup/action.md -->
+<!-- https://github.com/lowlighter/metrics/blob/master/.github/readme/partials/documentation/setup/action.md -->
+<!--
 
+-->
 
 I like to write code. I write code to learn, and to make things that are useful to me, and maybe you.
 
-🎥 [twitch.tv/darthminos](https://twitch.tv/darthminos)  
-⏯️ [youtube.com/darthminos](https://youtube.com/darthminos)  
-📸 [instagram.com/darthminos](https://instagram.com/darthminos)  
 🐦 [x.com/@darthminos](https://x.com/@darthminos)  
 🐦 <a href="https://bsky.app/profile/darthminos.com" rel="me">bsky.app/profile/darthminos.com</a>  
+📸 [instagram.com/darthminos](https://instagram.com/darthminos)  
 ⏲️ [tiktok.com/@darthminos](https://tiktok.com/@darthminos)  
 🕸️ [darthminos.com](https://darthminos.com)  
-♾️ [medal.tv/darthminos](https://medal.tv/darthminos)  
-😆 [dixper.gg/darthminos](https://dixper.gg/darthminos)  
+
+🍵 [buymeacoffee.com/darthminos](https://buymeacoffee.com/darthminos)  
+🍵 [ko-fi.com/darthminos](https://ko-fi.com/darthminos)  
+💙 [github.com/sponsors/darthminos](https://github.com/sponsors/darthminos)  
+
+⏯️ [youtube.com/darthminos](https://youtube.com/darthminos)  
+🎥 [twitch.tv/darthminos](https://twitch.tv/darthminos)  
 
 <!--
 
