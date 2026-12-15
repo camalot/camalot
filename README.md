@@ -1,5 +1,8 @@
-![Metrics](/github-metrics.svg)
-<!-- https://github.com/lowlighter/metrics/blob/master/.github/readme/partials/documentation/setup/action.md -->
+[![Metrics](/github-metrics.svg)](https://github.com/camalot)  
+[![](https://github-readme-stats-fast.vercel.app/api/streak?username=camalot&show_icons=true&theme=dracula&bg_color=00000000&hide_border=true)](https://github.com/camalot)  
+[![](https://github-readme-stats-fast.vercel.app/api?username=camalot&show_icons=true&theme=dracula&bg_color=00000000&hide_border=true)](https://github.com/camalot)  
+[![](https://github-readme-stats-fast.vercel.app/api/top-langs?username=camalot&show_icons=true&theme=dracula&bg_color=00000000&hide_border=true&layout=compact)](https://github.com/camalot)  
+
 <!-- https://github.com/lowlighter/metrics/blob/master/.github/readme/partials/documentation/setup/action.md -->
 <!--
 
